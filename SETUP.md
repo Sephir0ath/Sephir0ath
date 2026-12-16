@@ -4,8 +4,6 @@ Este perfil usa elementos dinámicos que se renderizan automáticamente:
 
 - **Banner**: `capsule-render` (animado al cargar).
 - **Stats y lenguajes**: `github-readme-stats` (dinámico).
-- **Racha de contribuciones**: `streak-stats.demolab.com` (dinámico).
-- **Contador de visitas**: `komarev.com/ghpvc`.
 
 ## Publicación
 
@@ -17,7 +15,6 @@ Este perfil usa elementos dinámicos que se renderizan automáticamente:
 
 - Color principal: reemplaza `3FB950` por otro hex (sin `#`) en `README.md`.
 - Para ocultar stats privadas, elimina `&count_private=true`.
-- Para cambiar el idioma/etiqueta del contador, ajusta el parámetro `label=`.
 
 ## Nota
 
